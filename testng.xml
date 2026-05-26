@@ -9,7 +9,7 @@
     <test name="SweetCartTests">
 
         <classes>
-
+               <class name="tests.SweetsTest"/>
         </classes>
 
     </test>
